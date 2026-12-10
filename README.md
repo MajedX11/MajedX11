@@ -30,7 +30,7 @@
 | 🧪 [security-plus-labs](https://github.com/MajedX11/security-plus-labs) | Hands-on labs, each tied to a concept and a real-world breach |
 
 ### 🧪 Latest lab
-**[Lab 01 · Hashing & Integrity](https://github.com/MajedX11/security-plus-labs/tree/main/01-hashing-integrity)**: an attacker swaps one employee's IBAN in a payroll file. Looks the same to the eye, but the SHA-256 hash catches it.
+**[Lab 02 · Digital Signatures](https://github.com/MajedX11/security-plus-labs/tree/main/02-digital-signatures)**: the finance manager signs a 50,000 SAR payment approval. Someone changes it to 500,000, but the signature check fails right away, and only his private key could make a new one.
 
 ---
 <p align="center"><i>“Never trust, always verify.”</i></p>
