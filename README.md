@@ -8,8 +8,7 @@
 ---
 
 ### 🛡️ About me
-- 🔐 Focused on **cybersecurity fundamentals**: CIA triad, cryptography, access control, threat detection
-- 🧪 Every concept I learn gets a **hands-on lab** and a **real-world incident** behind it
+- 🔐 Interested in cybersecurity, and I like applying what I learn in hands-on labs
 - 🌍 Learning in **English & Arabic**
 
 ### 🧰 Tools & Skills
@@ -31,7 +30,7 @@
 | 🧪 [security-plus-labs](https://github.com/MajedX11/security-plus-labs) | Hands-on labs, each tied to a concept and a real-world breach |
 
 ### 🧪 Latest lab
-**[Lab 01 · Hashing & Integrity](https://github.com/MajedX11/security-plus-labs/tree/main/01-hashing-integrity)**: changed one digit in a file (`1000` → `9000`) and 63 of 64 hex digits of its SHA-256 hash changed. That's how tampering gets caught.
+**[Lab 01 · Hashing & Integrity](https://github.com/MajedX11/security-plus-labs/tree/main/01-hashing-integrity)**: an attacker swaps one employee's IBAN in a payroll file. Looks the same to the eye, but the SHA-256 hash catches it.
 
 ---
 <p align="center"><i>“Never trust, always verify.”</i></p>
