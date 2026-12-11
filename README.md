@@ -2,7 +2,7 @@
 <p align="center"><b>Aspiring Cybersecurity Specialist</b> · I learn security by building it, breaking it and writing it up.</p>
 
 <p align="center">
-  <a href="https://github.com/MajedX11/cybersecurity-labs"><img src="https://img.shields.io/badge/Labs-Hands--on_Security-8e44ec?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/MajedX11/CyberSecurity-Labs"><img src="https://img.shields.io/badge/Labs-Hands--on_Security-8e44ec?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
 ---
@@ -27,10 +27,10 @@
 
 | Project | What it is |
 |---|---|
-| 🧪 [cybersecurity-labs](https://github.com/MajedX11/cybersecurity-labs) | Hands-on labs, each tied to a concept and a real-world breach |
+| 🧪 [CyberSecurity-Labs](https://github.com/MajedX11/CyberSecurity-Labs) | Hands-on labs, each tied to a concept and a real-world breach |
 
 ### 🧪 Latest lab
-**[Lab 03 · AAA & Logon Auditing](https://github.com/MajedX11/cybersecurity-labs/tree/main/03-aaa-logon-auditing)**: someone keeps guessing passwords on a coworker's account, then says "wasn't me". The Windows security log (event 4625) shows every attempt, when it happened and which account was targeted.
+**[Lab 03 · AAA & Logon Auditing](https://github.com/MajedX11/CyberSecurity-Labs/tree/main/03-aaa-logon-auditing)**: someone keeps guessing passwords on a coworker's account, then says "wasn't me". The Windows security log (event 4625) shows every attempt, when it happened and which account was targeted.
 
 ---
 <p align="center"><i>“Never trust, always verify.”</i></p>
