@@ -30,7 +30,7 @@
 | 🧪 [cybersecurity-labs](https://github.com/MajedX11/cybersecurity-labs) | Hands-on labs, each tied to a concept and a real-world breach |
 
 ### 🧪 Latest lab
-**[Lab 02 · Digital Signatures](https://github.com/MajedX11/cybersecurity-labs/tree/main/02-digital-signatures)**: the finance manager signs a 50,000 SAR payment approval. Someone changes it to 500,000, but the signature check fails right away, and only his private key could make a new one.
+**[Lab 03 · AAA & Logon Auditing](https://github.com/MajedX11/cybersecurity-labs/tree/main/03-aaa-logon-auditing)**: someone keeps guessing passwords on a coworker's account, then says "wasn't me". The Windows security log (event 4625) shows every attempt, when it happened and which account was targeted.
 
 ---
 <p align="center"><i>“Never trust, always verify.”</i></p>
