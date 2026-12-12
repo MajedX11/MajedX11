@@ -30,7 +30,7 @@
 | 🧪 [CyberSecurity-Labs](https://github.com/MajedX11/CyberSecurity-Labs) | Hands-on labs, each tied to a concept and a real-world breach |
 
 ### 🧪 Latest lab
-**[Lab 03 · AAA & Logon Auditing](https://github.com/MajedX11/CyberSecurity-Labs/tree/main/03-aaa-logon-auditing)**: someone keeps guessing passwords on a coworker's account, then says "wasn't me". The Windows security log (event 4625) shows every attempt, when it happened and which account was targeted.
+**[Lab 04 · Honeyfile](https://github.com/MajedX11/CyberSecurity-Labs/tree/main/04-honeyfile-deception)**: a fake salaries file nobody has a reason to open, with file auditing on it. The moment someone opens it, the security log (event 4663) shows who, when and with which program.
 
 ---
 <p align="center"><i>“Never trust, always verify.”</i></p>
